@@ -1,0 +1,7 @@
+{
+  "name": "session-root",
+  "private": true,
+  "scripts": {
+    "dev": "cd session && npm.cmd run dev"
+  }
+}
